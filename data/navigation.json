@@ -1,0 +1,102 @@
+{
+  "title": "Fennec-RAG",
+  "description": "مكتبة RAG العربية المتكاملة",
+  "version": "1.0.0",
+  "sections": [
+    {
+      "id": "getting-started",
+      "title": "البداية السريعة",
+      "icon": "⚡",
+      "items": [
+        { "id": "overview", "title": "نظرة عامة", "file": null, "type": "overview" }
+      ]
+    },
+    {
+      "id": "rag",
+      "title": "نظام RAG",
+      "icon": "🧠",
+      "items": [
+        { "id": "rag-system", "title": "RAGSystem", "file": "r_doc/01_RAGSystem.md", "badge": "core" },
+        { "id": "agentic-rag", "title": "AgenticRAG", "file": "r_doc/02_AgenticRAG.md" },
+        { "id": "prompt-router", "title": "PromptRouter", "file": "r_doc/02_PromptRouter.md" },
+        { "id": "conversational-rag", "title": "ConversationalRAG", "file": "r_doc/03_ConversationalRAG.md" },
+        { "id": "reranker", "title": "Reranker", "file": "r_doc/03_Reranker.md" },
+        { "id": "domain-specific-rag", "title": "DomainSpecificRAG", "file": "r_doc/04_DomainSpecificRAG.md" },
+        { "id": "multi-document-rag", "title": "MultiDocumentRAG", "file": "r_doc/04_MultiDocumentRAGSystem.md" },
+        { "id": "federated-rag", "title": "FederatedRAG", "file": "r_doc/05_FederatedRAG.md" },
+        { "id": "graph-rag", "title": "GraphRAG", "file": "r_doc/06_GraphRAG.md" },
+        { "id": "hybrid-search-rag", "title": "HybridSearchRAG", "file": "r_doc/07_HybridSearchRAG.md" },
+        { "id": "multi-hop-rag", "title": "MultiHopRAG", "file": "r_doc/08_MultiHopRAG.md" },
+        { "id": "streaming-rag", "title": "StreamingRAG", "file": "r_doc/10_StreamingRAG.md" },
+        { "id": "rag-chat-ui", "title": "RagChatUI", "file": "r_doc/11_RagChatUI.md" },
+        { "id": "self-improving", "title": "Self-Improving RAG", "file": "r_doc/self_improving.md" }
+      ]
+    },
+    {
+      "id": "embeddings",
+      "title": "التضمينات",
+      "icon": "🔢",
+      "items": [
+        { "id": "base-embedder", "title": "BaseEmbedder", "file": "embeddings/01_BaseEmbedder.md", "badge": "abstract" },
+        { "id": "openai-embedder", "title": "OpenAIEmbedder", "file": "embeddings/02_OpenAIEmbedder.md" },
+        { "id": "gemini-embedder", "title": "GeminiEmbedder", "file": "embeddings/03_GeminiEmbedder.md" },
+        { "id": "huggingface-embedder", "title": "HuggingFaceEmbedder", "file": "embeddings/04_HuggingFaceEmbedder.md" },
+        { "id": "arabic-embedder", "title": "ArabicEmbedder", "file": "embeddings/05_ArabicEmbedder.md", "badge": "ar" },
+        { "id": "mistral-embedder", "title": "MistralEmbedder", "file": "embeddings/06_MistralEmbedder.md" },
+        { "id": "ollama-embedder", "title": "OllamaEmbedder", "file": "embeddings/07_OllamaEmbedder.md" },
+        { "id": "embedder-config", "title": "EmbedderConfig", "file": "embeddings/08_EmbedderConfig.md" }
+      ]
+    },
+    {
+      "id": "memory",
+      "title": "الذاكرة",
+      "icon": "💾",
+      "items": [
+        { "id": "memory-system", "title": "Memory System", "file": "memory_system_documentation.md" },
+        { "id": "cache", "title": "Multi-Level Cache", "file": "cache_documentation.md" },
+        { "id": "persistence", "title": "Persistence Manager", "file": "persistence_manager_documentation.md" }
+      ]
+    },
+    {
+      "id": "processing",
+      "title": "المعالجة",
+      "icon": "⚙️",
+      "items": [
+        { "id": "chunker", "title": "Text Chunker", "file": "chunker_documentation.md" },
+        { "id": "context-manager", "title": "Context Manager", "file": "context_manager_documentation.md" },
+        { "id": "loaders", "title": "Document Loaders", "file": "loaders_documentation.md" },
+        { "id": "output-parsers", "title": "Output Parsers", "file": "output_parsers_documentation.md" },
+        { "id": "prompts", "title": "Prompt Library", "file": "prompt_library_docs.md" }
+      ]
+    },
+    {
+      "id": "llm",
+      "title": "نماذج اللغة",
+      "icon": "🤖",
+      "items": [
+        { "id": "llm-interfaces", "title": "LLM Interfaces", "file": "llm_interfaces_documentation.md" },
+        { "id": "vector-databases", "title": "Vector Databases", "file": "vector_databases_documentation.md" },
+        { "id": "semantic-router", "title": "Semantic Router", "file": "Semantic_Router_Documentation.md" }
+      ]
+    },
+    {
+      "id": "safety",
+      "title": "الأمان والجودة",
+      "icon": "🛡️",
+      "items": [
+        { "id": "hallucination-guard", "title": "Hallucination Guard", "file": "hallucination_guard_documentation.md" }
+      ]
+    },
+    {
+      "id": "observability",
+      "title": "المراقبة والتحليل",
+      "icon": "📊",
+      "items": [
+        { "id": "evaluator", "title": "Evaluator Dashboard", "file": "Evaluator_Dashboard_Docs.md" },
+        { "id": "observability", "title": "Observability System", "file": "Observability_System_Documentation.md" },
+        { "id": "monitor", "title": "Monitor", "file": "monitor_documentation.md" },
+        { "id": "plugin-system", "title": "Plugin System", "file": "Plugin_System_Documentation.md" }
+      ]
+    }
+  ]
+}
